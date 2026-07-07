@@ -1,0 +1,11 @@
+/vendor/
+composer.lock
+.phpunit.cache/
+.phpunit.result.cache
+/storage/*.pfx
+/storage/*.p12
+/storage/*.pem
+/storage/xml/
+/storage/pdf/
+.env
+.DS_Store

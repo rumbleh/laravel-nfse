@@ -1,0 +1,61 @@
+{
+    "name": "rumbleh/laravel-nfse",
+    "description": "Pacote Laravel para emissão de NFS-e pelo Sistema Nacional NFS-e (gov.br): DPS, assinatura A1, SEFIN Nacional, ADN, Parâmetros Municipais, DANFSE e eventos.",
+    "keywords": [
+        "nfse",
+        "nfse-nacional",
+        "dps",
+        "sefin",
+        "adn",
+        "danfse",
+        "laravel",
+        "gov.br",
+        "nota-fiscal"
+    ],
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Rumbleh",
+            "email": "rumbleh@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-openssl": "*",
+        "ext-dom": "*",
+        "ext-zlib": "*",
+        "ext-curl": "*",
+        "guzzlehttp/guzzle": "^7.8",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Rumbleh\\Nfse\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Rumbleh\\Nfse\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Rumbleh\\Nfse\\NfseServiceProvider"
+            ],
+            "aliases": {
+                "Nfse": "Rumbleh\\Nfse\\Facades\\Nfse"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
